@@ -1,0 +1,21 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Backend uploads and temp files
+backend/uploads/
+backend/services/tmp/
+
+# Logs
+npm-debug.log*
+
+# Large ML / CV files
+backend/opencv.js
+backend/services/face-models/*.caffemodel
+backend/services/face-models/*.prototxt
+backend/services/face-models/*.yaml
+backend/services/face-models/*.xml
+
+
